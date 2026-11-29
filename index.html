@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>OBSIDIAN — Collector Motor House</title>
+  <meta name="description" content="A private collection of classic and collector automobiles and motorcycles, 1928 to 1978. Viewed by appointment. Handed over in ceremony.">
+  <meta name="theme-color" content="#080605">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://obsidian-collector-motor-house.vercel.app/">
+
+  <!-- link previews (WhatsApp, iMessage, Facebook, LinkedIn, X, Slack) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OBSIDIAN">
+  <meta property="og:url" content="https://obsidian-collector-motor-house.vercel.app/">
+  <meta property="og:title" content="OBSIDIAN — Collector Motor House">
+  <meta property="og:description" content="Built once. Kept by few. Nineteen classic machines, 1928 to 1978, viewed by appointment.">
+  <meta property="og:image" content="https://obsidian-collector-motor-house.vercel.app/assets/img/og.jpg">
+  <meta property="og:image:secure_url" content="https://obsidian-collector-motor-house.vercel.app/assets/img/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A black 1930s coupé in a dark studio beside the words: OBSIDIAN. Built once. Kept by few.">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="OBSIDIAN — Collector Motor House">
+  <meta name="twitter:description" content="Built once. Kept by few. Nineteen classic machines, 1928 to 1978, viewed by appointment.">
+  <meta name="twitter:image" content="https://obsidian-collector-motor-house.vercel.app/assets/img/og.jpg">
+  <meta name="twitter:image:alt" content="A black 1930s coupé in a dark studio beside the words: OBSIDIAN. Built once. Kept by few.">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23080605'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%23c4a05a' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&family=EB+Garamond:ital,wght@0,400..600;1,400..600&display=swap">
+
+  <link rel="preload" as="image" href="assets/img/hero-wide-1440.webp" imagesrcset="assets/img/hero-wide-1440.webp 1440w, assets/img/hero-wide-2560.webp 2560w" imagesizes="100vw" media="(min-aspect-ratio: 4/5)">
+  <link rel="preload" as="image" href="assets/img/hero-tall-720.webp" imagesrcset="assets/img/hero-tall-720.webp 720w, assets/img/hero-tall-1080.webp 1080w" imagesizes="100vw" media="(max-aspect-ratio: 4/5)">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip" href="#collection">Skip to the collection</a>
+
+  <!-- ============ OPENING — an iris, as in the old picture houses ============ -->
+  <div class="opening" id="opening" aria-hidden="true">
+    <div class="opening__inner">
+      <div class="opening__seal">
+        <svg viewBox="0 0 200 200">
+          <circle class="opening__ring" cx="100" cy="100" r="92"/>
+          <circle class="opening__ring opening__ring--inner" cx="100" cy="100" r="84"/>
+        </svg>
+        <span class="opening__o">O</span>
+      </div>
+      <p class="opening__mark">OBSIDIAN</p>
+      <p class="opening__sub">Collector Motor House</p>
+      <span class="opening__rule"><i></i><b></b><i></i></span>
+    </div>
+  </div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="nav">
+    <a class="nav__mark" href="#top" aria-label="OBSIDIAN, back to top">OBSIDIAN</a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#collection">Collection</a>
+      <a href="#atelier">Atelier</a>
+      <a href="#ritual">Ritual</a>
+      <a href="#viewing" class="nav__cta">Private viewing</a>
+    </nav>
+    <div class="nav__tools">
+      <button class="record" type="button" data-sound-toggle aria-pressed="true" aria-label="Music">
+        <span class="record__label" data-music-label>Play music</span>
+        <span class="record__disc" aria-hidden="true"><i></i></span>
+      </button>
+      <button class="nav__menu" type="button" id="menu-open" aria-controls="menu" aria-expanded="false">
+        <span class="mono">Menu</span><span class="nav__burger" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+
+  <dialog class="menu" id="menu" aria-label="Menu" data-lenis-prevent>
+    <div class="menu__top">
+      <span class="nav__mark">OBSIDIAN</span>
+      <button class="icon-btn" type="button" data-close aria-label="Close menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav class="menu__links" aria-label="Menu">
+      <a href="#collection"><span class="mono">II</span>Collection</a>
+      <a href="#atelier"><span class="mono">III</span>Atelier</a>
+      <a href="#ritual"><span class="mono">IV</span>Ritual</a>
+      <a href="#viewing"><span class="mono">V</span>Private viewing</a>
+    </nav>
+    <div class="menu__foot">
+      <button class="record record--menu" type="button" data-sound-toggle aria-pressed="true">
+        <span class="record__disc" aria-hidden="true"><i></i></span>
+        <span class="mono">Music <span data-sound-label>on</span></span>
+      </button>
+      <p class="mono faint">By appointment only</p>
+    </div>
+  </dialog>
+
+  <main id="top">
+    <!-- ============ I. HERO ============ -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero__media" aria-hidden="true">
+        <picture class="hero__layer hero__base">
+          <source media="(max-aspect-ratio: 4/5)" srcset="assets/img/hero-tall-720.webp 720w, assets/img/hero-tall-1080.webp 1080w" sizes="100vw">
+          <img src="assets/img/hero-wide-1440.webp" srcset="assets/img/hero-wide-1440.webp 1440w, assets/img/hero-wide-2560.webp 2560w" sizes="100vw" alt="" fetchpriority="high" decoding="async">
+        </picture>
+        <picture class="hero__layer hero__lit">
+          <source media="(max-aspect-ratio: 4/5)" srcset="assets/img/hero-tall-720.webp 720w, assets/img/hero-tall-1080.webp 1080w" sizes="100vw">
+          <img src="assets/img/hero-wide-1440.webp" srcset="assets/img/hero-wide-1440.webp 1440w, assets/img/hero-wide-2560.webp 2560w" sizes="100vw" alt="" decoding="async">
+        </picture>
+        <div class="hero__lamp"></div>
+        <div class="hero__fade"></div>
+      </div>
+
+      <div class="hero__content">
+        <p class="eyebrow mono" data-rise>Collector Motor House <span class="dot">·</span> By appointment</p>
+        <h1 class="hero__title" id="hero-title">
+          <span class="line"><span data-rise>Built once.</span></span>
+          <span class="line"><em data-rise>Kept by few.</em></span>
+        </h1>
+        <p class="hero__lede" data-rise>Fifteen automobiles and four motorcycles, 1928 to 1978. Viewed in private. Handed over in ceremony.</p>
+        <div class="hero__actions" data-rise>
+          <a class="btn" href="#collection" data-magnetic><span>Enter the collection</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <p class="hero__hint mono"><span class="hero__hint-dot" aria-hidden="true"></span><span data-hint-desktop>Move to light the car</span><span data-hint-touch>Touch to light the car</span></p>
+        </div>
+      </div>
+
+      <a class="scroll-cue mono" href="#manifesto" aria-label="Scroll to continue">
+        <span class="scroll-cue__line" aria-hidden="true"></span>Descend
+      </a>
+    </section>
+
+    <!-- ============ MANIFESTO ============ -->
+    <section class="manifesto" id="manifesto" aria-label="Manifesto">
+      <div class="manifesto__inner">
+        <p class="eyebrow mono" data-reveal>I <span class="dot">—</span> The Vault</p>
+        <p class="manifesto__text" data-words>Every machine in this room has outlived the hands that built it. It has waited, in the dark, for one more owner: someone who will not hurry it, will not explain it, and will never quite get used to it. Take your time. Nothing here is in a hurry, and nothing here is offered twice.</p>
+      </div>
+      <div class="manifesto__line" aria-hidden="true">
+        <img src="assets/img/art1-1200.webp" srcset="assets/img/art1-1200.webp 1200w, assets/img/art1-2400.webp 2400w" sizes="100vw" alt="" loading="lazy" decoding="async">
+      </div>
+    </section>
+
+    <!-- ============ II. COLLECTION ============ -->
+    <section class="collection" id="collection" aria-labelledby="collection-title">
+      <div class="fleuron" aria-hidden="true"><i></i><b></b><i></i></div>
+      <header class="section-head">
+        <div>
+          <p class="eyebrow mono" data-reveal>II <span class="dot">—</span> The Collection</p>
+          <h2 class="section-title" id="collection-title">
+            <span class="line"><span data-reveal>Nineteen machines.</span></span>
+            <span class="line"><em data-reveal>One of each.</em></span>
+          </h2>
+        </div>
+        <div class="chips" role="group" aria-label="Jump to" data-reveal>
+          <button class="chip" type="button" data-jump="auto">Automobiles <span class="mono">15</span></button>
+          <button class="chip" type="button" data-jump="moto">Motorcycles <span class="mono">04</span></button>
+          <button class="chip chip--quiet" type="button" id="index-open" aria-controls="index">Index
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+        </div>
+      </header>
+
+      <div class="stage" id="stage">
+        <div class="stage__media" id="stage-media" data-cursor="Open">
+          <img class="stage__img is-current" alt="" decoding="async">
+          <img class="stage__img" alt="" decoding="async">
+          <div class="stage__sheen" aria-hidden="true"></div>
+          <button class="icon-btn stage__nav stage__nav--prev" type="button" data-step="-1" aria-label="Previous machine">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          </button>
+          <button class="icon-btn stage__nav stage__nav--next" type="button" data-step="1" aria-label="Next machine">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+
+        <div class="stage__info" aria-live="polite">
+          <div class="stage__meta">
+            <p class="mono stage__lot">Lot Nº <span data-f="lot">01</span> <span class="faint">/ 19</span></p>
+            <p class="mono stage__kind faint" data-f="kind">Automobile</p>
+          </div>
+          <p class="stage__year odo" data-f="year" aria-hidden="true">1929</p>
+          <h3 class="stage__name"><span class="line"><span data-f="name">Boat-tail Speedster</span></span></h3>
+          <p class="stage__line"><em data-f="line">Aluminium, mahogany and nerve.</em></p>
+          <dl class="stage__specs" data-f="specs"></dl>
+          <div class="stage__actions">
+            <button class="btn" type="button" id="dossier-open" data-magnetic><span>Open the dossier</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+            <a class="link-quiet mono" href="#viewing" data-request>Request a viewing</a>
+          </div>
+        </div>
+
+        <div class="stage__dial">
+          <div class="dial" id="dial" role="slider" tabindex="0" aria-label="Tuning dial: choose a machine"
+            aria-valuemin="1" aria-valuemax="19" aria-valuenow="1" aria-valuetext="Lot 01" data-cursor="Drag">
+            <div class="dial__track" id="dial-track"></div>
+            <div class="dial__needle" aria-hidden="true"></div>
+          </div>
+          <p class="dial__hint mono faint" aria-hidden="true"><span data-hint-desktop>Drag the dial, or use ← → to tune</span><span data-hint-touch>Swipe the dial or the photo to tune</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THE ROAD ============ -->
+    <section class="road" id="road" aria-label="Interlude">
+      <div class="road__media" aria-hidden="true">
+        <img src="assets/img/art3-1200.webp" srcset="assets/img/art3-1200.webp 1200w, assets/img/art3-2400.webp 2400w" sizes="100vw" alt="" loading="lazy" decoding="async">
+      </div>
+      <div class="road__content">
+        <h2 class="road__title">
+          <span class="line"><span data-reveal>It was never meant</span></span>
+          <span class="line"><em data-reveal>to stand still.</em></span>
+        </h2>
+        <p class="mono road__note" data-reveal>Every machine leaves the vault the way it arrived: under its own power.</p>
+      </div>
+    </section>
+
+    <!-- ============ III. ATELIER ============ -->
+    <section class="atelier" id="atelier" aria-labelledby="atelier-title">
+      <div class="fleuron" aria-hidden="true"><i></i><b></b><i></i></div>
+      <header class="section-head section-head--split">
+        <div>
+          <p class="eyebrow mono" data-reveal>III <span class="dot">—</span> The Atelier</p>
+          <h2 class="section-title" id="atelier-title">
+            <span class="line"><span data-reveal>Restored by hand.</span></span>
+            <span class="line"><em data-reveal>Judged by eye.</em></span>
+          </h2>
+        </div>
+        <p class="lede" data-reveal>Before anything is offered, it is understood: every panel, every stitch, every number stamped on every part. What can be preserved is preserved. What must be remade is remade by hand, the way it was the first time.</p>
+      </header>
+
+      <figure class="plate plate--wide" data-plate data-reveal>
+        <div class="plate__img"><img src="assets/img/art2-1200.webp" srcset="assets/img/art2-1200.webp 1200w, assets/img/art2-2400.webp 2400w" sizes="(min-width: 900px) 88vw, 100vw" alt="A coachbuilder's chalk drawing of a 1930s coupé on dark paper, with pencils and a French curve" loading="lazy" decoding="async"></div>
+        <figcaption><span class="mono">I</span><span><strong>The Line</strong> Every restoration begins on paper, at full size, with the curve the coachbuilder intended.</span></figcaption>
+      </figure>
+
+      <div class="plates">
+        <figure class="plate" data-plate data-reveal>
+          <div class="plate__img"><img src="assets/img/plates/a01-700.webp" srcset="assets/img/plates/a01-700.webp 700w, assets/img/plates/a01-1200.webp 1200w" sizes="(min-width: 900px) 30vw, 90vw" alt="Hand-stitched oxblood leather with ivory saddle stitching" loading="lazy" decoding="async"></div>
+          <figcaption><span class="mono">II</span><span><strong>The Hide</strong> Saddle-stitched by hand, one thread at a time.</span></figcaption>
+        </figure>
+        <figure class="plate plate--drop" data-plate data-reveal>
+          <div class="plate__img"><img src="assets/img/plates/a02-700.webp" srcset="assets/img/plates/a02-700.webp 700w, assets/img/plates/a02-1200.webp 1200w" sizes="(min-width: 900px) 30vw, 90vw" alt="A varnished walnut steering wheel rim with drilled aluminium spokes" loading="lazy" decoding="async"></div>
+          <figcaption><span class="mono">III</span><span><strong>The Wheel</strong> Walnut, rivets and aluminium, returned to the hand.</span></figcaption>
+        </figure>
+        <figure class="plate" data-plate data-reveal>
+          <div class="plate__img"><img src="assets/img/plates/a04-700.webp" srcset="assets/img/plates/a04-700.webp 700w, assets/img/plates/a04-1200.webp 1200w" sizes="(min-width: 900px) 30vw, 90vw" alt="A restored straight-six engine with three polished carburettor trumpets" loading="lazy" decoding="async"></div>
+          <figcaption><span class="mono">IV</span><span><strong>The Heart</strong> Rebuilt to the tolerance it left the factory with.</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ IV. RITUAL ============ -->
+    <section class="ritual" id="ritual" aria-labelledby="ritual-title">
+      <div class="fleuron" aria-hidden="true"><i></i><b></b><i></i></div>
+      <header class="section-head">
+        <div>
+          <p class="eyebrow mono" data-reveal>IV <span class="dot">—</span> The Ritual</p>
+          <h2 class="section-title" id="ritual-title">
+            <span class="line"><span data-reveal>Ownership is not a transaction.</span></span>
+            <span class="line"><em data-reveal>It is a ceremony.</em></span>
+          </h2>
+        </div>
+      </header>
+
+      <div class="ritual__body">
+        <div class="ritual__frame" aria-hidden="true">
+          <img class="is-on" src="assets/img/plates/r00-700.webp" srcset="assets/img/plates/r00-700.webp 700w, assets/img/plates/r00-1200.webp 1200w" sizes="40vw" alt="" loading="lazy" decoding="async">
+          <img src="assets/img/plates/r01-700.webp" srcset="assets/img/plates/r01-700.webp 700w, assets/img/plates/r01-1200.webp 1200w" sizes="40vw" alt="" loading="lazy" decoding="async">
+          <img src="assets/img/plates/a03-700.webp" srcset="assets/img/plates/a03-700.webp 700w, assets/img/plates/a03-1200.webp 1200w" sizes="40vw" alt="" loading="lazy" decoding="async">
+          <img src="assets/img/plates/r02-700.webp" srcset="assets/img/plates/r02-700.webp 700w, assets/img/plates/r02-1200.webp 1200w" sizes="40vw" alt="" loading="lazy" decoding="async">
+          <div class="ritual__progress"><i></i></div>
+        </div>
+
+        <ol class="acts">
+          <li class="act" data-act="0">
+            <img class="act__img" src="assets/img/plates/r00-700.webp" alt="A leather armchair facing a black 1930s coupé under a single light" loading="lazy" decoding="async">
+            <span class="act__num">I</span>
+            <h3 class="act__title">The Viewing</h3>
+            <p>An evening in the vault, arranged around you. One chair, one machine, and as long as you wish to sit with it.</p>
+          </li>
+          <li class="act" data-act="1">
+            <img class="act__img" src="assets/img/plates/r01-700.webp" alt="An open leather logbook, period photographs and a letter sealed with red wax" loading="lazy" decoding="async">
+            <span class="act__num">II</span>
+            <h3 class="act__title">The Provenance</h3>
+            <p>Every owner, invoice and photograph since the day it was built, bound in leather and yours to keep. Nothing hidden. Everything documented.</p>
+          </li>
+          <li class="act" data-act="2">
+            <img class="act__img" src="assets/img/plates/a03-700.webp" alt="Gloved hands polishing a chrome bumper" loading="lazy" decoding="async">
+            <span class="act__num">III</span>
+            <h3 class="act__title">The Preparation</h3>
+            <p>Inspected by our hands and, if you wish, by your own specialist. Then delivered enclosed, wherever you choose to keep it.</p>
+          </li>
+          <li class="act" data-act="3">
+            <img class="act__img" src="assets/img/plates/r02-700.webp" alt="A vintage key on a leather fob resting on black velvet" loading="lazy" decoding="async">
+            <span class="act__num">IV</span>
+            <h3 class="act__title">The Handover</h3>
+            <p>At a time you choose, the key is placed in your palm. We step back. From that moment, it answers only to you.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ V. PRIVATE VIEWING ============ -->
+    <section class="viewing" id="viewing" aria-labelledby="viewing-title">
+      <div class="viewing__media" aria-hidden="true">
+        <img src="assets/img/vault-1200.webp" srcset="assets/img/vault-1200.webp 1200w, assets/img/vault-2400.webp 2400w" sizes="100vw" alt="" loading="lazy" decoding="async">
+      </div>
+      <div class="viewing__inner">
+        <div class="viewing__intro">
+          <p class="eyebrow mono" data-reveal>V <span class="dot">—</span> Private Viewing</p>
+          <h2 class="section-title" id="viewing-title">
+            <span class="line"><span data-reveal>Your evening</span></span>
+            <span class="line"><em data-reveal>in the vault.</em></span>
+          </h2>
+          <p class="lede" data-reveal>Tell us which machine has your attention. A curator will reply personally to arrange a private evening: no showroom floor, no other guests.</p>
+        </div>
+
+        <form class="form" id="viewing-form" novalidate data-endpoint="" data-reveal>
+          <div class="field">
+            <label for="f-name" class="mono">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+            <p class="field__err" id="f-name-err"></p>
+          </div>
+          <div class="field">
+            <label for="f-contact" class="mono">Email or telephone</label>
+            <input id="f-contact" name="contact" type="text" autocomplete="email" inputmode="email" required>
+            <p class="field__err" id="f-contact-err"></p>
+          </div>
+          <div class="field field--half">
+            <label for="f-lot" class="mono">The machine</label>
+            <select id="f-lot" name="lot"><option value="">Not yet decided</option></select>
+          </div>
+          <div class="field field--half">
+            <label for="f-date" class="mono">Preferred evening</label>
+            <input id="f-date" name="date" type="date">
+          </div>
+          <div class="field">
+            <label for="f-note" class="mono">A note <span class="faint">(optional)</span></label>
+            <textarea id="f-note" name="note" rows="2"></textarea>
+          </div>
+
+          <div class="form__seal">
+            <button class="hold hold--seal" type="button" id="seal" data-cursor="Hold" aria-describedby="seal-help">
+              <svg class="hold__ring" viewBox="0 0 120 120" aria-hidden="true"></svg>
+              <span class="hold__core" aria-hidden="true"><span class="hold__mono">O</span></span>
+              <span class="sr-only">Hold to seal and send your request</span>
+            </button>
+            <div>
+              <p class="form__seal-title"><em>Hold</em> to seal your request</p>
+              <p class="mono faint" id="seal-help"><span data-hint-desktop>Press and hold the seal · or hold Space</span><span data-hint-touch>Press and hold the seal</span></p>
+            </div>
+          </div>
+          <p class="form__privacy mono faint">Your details are used only to arrange your viewing.</p>
+        </form>
+
+        <div class="sealed" id="sealed" hidden tabindex="-1">
+          <div class="sealed__wax" aria-hidden="true"><span>O</span></div>
+          <h3 class="sealed__title"><em>Sealed.</em></h3>
+          <p>Thank you. A curator will be in touch personally to arrange your evening.</p>
+          <button class="link-quiet mono" type="button" id="sealed-again">Request another viewing</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <p class="footer__mark" aria-hidden="true">OBSIDIAN</p>
+    <div class="footer__cols">
+      <div><p class="mono faint">The vault</p><p>[Showroom address]<br>[City, Country]</p></div>
+      <div><p class="mono faint">Hours</p><p>By appointment only</p></div>
+      <div><p class="mono faint">Curators</p><p><a href="tel:+000000000">[+00 000 000 000]</a><br><a href="mailto:curator@example.com">[curator@example.com]</a></p></div>
+      <div><p class="mono faint">Follow</p><p><a href="#" rel="noopener">[Instagram]</a></p></div>
+    </div>
+    <div class="footer__base mono faint">
+      <span>© <span data-year>MMXXVI</span> OBSIDIAN Collector Motor House</span>
+      <span class="footer__credit">Website designed by <span class="footer__designer">Ian Fredrick Alindi</span></span>
+      <a href="#top">Back to the top ↑</a>
+    </div>
+  </footer>
+
+  <!-- ============ DOSSIER ============ -->
+  <dialog class="dossier" id="dossier" aria-labelledby="dossier-name" data-lenis-prevent>
+    <div class="dossier__bar">
+      <p class="mono">Dossier <span class="faint">·</span> Lot Nº <span data-d="lot">01</span> <span class="faint">/ 19</span></p>
+      <div class="dossier__tools">
+        <button class="icon-btn" type="button" data-dstep="-1" aria-label="Previous machine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+        <button class="icon-btn" type="button" data-dstep="1" aria-label="Next machine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <button class="icon-btn" type="button" data-close aria-label="Close dossier"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+    </div>
+    <div class="dossier__scroll">
+      <figure class="dossier__hero"><img data-d="img" alt="" decoding="async"></figure>
+      <div class="dossier__grid">
+        <div>
+          <p class="dossier__year" data-d="year">1929</p>
+          <h2 class="dossier__name" id="dossier-name" data-d="name">Boat-tail Speedster</h2>
+          <p class="dossier__line"><em data-d="line"></em></p>
+          <p class="dossier__story" data-d="story"></p>
+        </div>
+        <div>
+          <dl class="dossier__specs" data-d="specs"></dl>
+          <p class="dossier__price"><span class="mono faint">Offered</span><span>By private treaty</span></p>
+          <button class="btn btn--solid" type="button" id="dossier-request"><span>Request a private viewing</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <figure class="dossier__detail">
+        <img data-d="detail" alt="" loading="lazy" decoding="async">
+        <figcaption class="mono faint" data-d="detailcap"></figcaption>
+      </figure>
+    </div>
+  </dialog>
+
+  <!-- ============ INDEX ============ -->
+  <dialog class="index" id="index" aria-label="Index of the collection" data-lenis-prevent>
+    <div class="dossier__bar">
+      <p class="mono">Index <span class="faint">· 19 machines</span></p>
+      <button class="icon-btn" type="button" data-close aria-label="Close index"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <ol class="index__list" id="index-list"></ol>
+    <div class="index__peek" aria-hidden="true"><img alt=""></div>
+  </dialog>
+
+  <div class="lamp" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__ring"></span><span class="cursor__dot"></span><span class="cursor__label mono"></span></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js" defer></script>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/sound.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
